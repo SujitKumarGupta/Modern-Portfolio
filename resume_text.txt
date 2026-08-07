@@ -1,0 +1,41 @@
+Sujit Kumar Gupta 
+9026153904|     sujitagrahari555@gmail.com |  LinkedIn | GitHub 
+ 
+Professional Summary 
+A tech enthusiast with hands-on experience in web application and full-stack development, equipped 
+with soft skills such as leadership, problem-solving, and teamwork. Seeking an opportunity to apply 
+technical knowledge, contribute to innovative solutions, and grow in the tech industry. 
+Education 
+Jain (Deemed-to-be) University – B. Tech in Computer Science                     2022-2026 | (GPA: 8.65) 
+Kalika Higher Secondary School                                                      2019-2021 | (Percentage: 82.25%) 
+Public Vision High School                                                                2006-2019 | (Percentage: 91.25%) 
+Experience (Academic Role) 
+Car Price Predictor | Python, MongoDB 
+• Developed a regression-based machine learning model as part of a team project. 
+• Utilized Python libraries and tools, including Pandas, NumPy, Matplotlib, Streamlit, Datetime, 
+and Pickle for data processing and visualization.  
+• Achieved a prediction accuracy of 85%. 
+Hotel Booking App (Apna College) | Full-Stack, RESTFUL APIs 
+• Architected and deployed a full-stack hotel and homestay booking platform using the MVC 
+architecture. 
+• Used Cloud service for image storage. 
+Projects 
+Classic Snake Game in JavaScript | HTML, CSS, JavaScript 
+• Developed a browser-based version of the classic Snake Game with real-time movement, 
+collision detection, and score tracking.  
+ Jarvis – Smart AI Assistant | Python, webbrowser, pyttsx3, speech_recognition 
+• Implemented a voice-controlled assistant similar to Alexa that can play music and open 
+websites like YouTube, Google, and LinkedIn. 
+• Successfully integrated with News Api and Google Gemini API to handle a wider range of 
+user commands. 
+Technical Skills 
+• Languages: Java, Python (Basic), JavaScript 
+• Frameworks and Libraries: React.js, Node.js, Express.js, Tailwind 
+• Databases: MongoDB, SQL 
+• Developer Tools: VS Code, GitHub 
+• Soft Skills: Leadership, Teamwork, Active Listening, Critical Thinking, Problem-solving, 
+Communication 
+Certifications 
+➢ Introduction to Software Engineering | Certificate 
+➢ Developing Front-End Apps with React| Certificate 
+➢ Introduction to the Internet of Things and Embedded Systems| Certificate 
